@@ -1,6 +1,6 @@
 ### Luis Arancibia
 
-Software engineer (15+ years in payment systems, HSM/cryptography, and backend infrastructure) and independent security/formal-methods researcher. Computer Engineer (FIUBA / UBA).
+Software engineer (15+ years in backend systems) and independent security/formal-methods researcher. Computer Engineer (FIUBA / UBA).
 
 #### Public repositories
 - **[`crisol-mba-x64`](https://github.com/larancibia/crisol-mba-x64)** — Certified x86-64 mixed Boolean-arithmetic deobfuscation via hybrid CEGIS, CaDiCaL LRAT proofs, and Lean 4 `bv_decide` (DOI: [10.5281/zenodo.24476603](https://doi.org/10.5281/zenodo.24476603)).
